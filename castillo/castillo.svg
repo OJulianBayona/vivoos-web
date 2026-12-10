@@ -1,46 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" role="img" aria-label="Ilustración de un castillo">
-  <!-- Ilustración provisional (no es foto del producto) -->
-  <g stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" role="img" aria-label="Silueta de un castillo">
+  <!-- Silueta de expectativa (no es foto del producto) -->
+  <g fill="#1e0b4b" stroke="#1e0b4b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
     <!-- banderines -->
-    <g stroke="#2e1065" stroke-width="6">
-      <path d="M300 22v54M112 118v46M488 118v46"/>
-    </g>
-    <path d="M300 24l44 14-44 14z" fill="#fde047"/>
-    <path d="M112 120l36 12-36 12z" fill="#fde047"/>
-    <path d="M488 120l36 12-36 12z" fill="#fde047"/>
-
+    <path d="M300 22v54M112 118v46M488 118v46" fill="none"/>
+    <path d="M300 24l44 14-44 14z"/>
+    <path d="M112 120l36 12-36 12z"/>
+    <path d="M488 120l36 12-36 12z"/>
     <!-- torre central -->
-    <path d="M300 70l66 120H234z" fill="#5eead4"/>
-    <path d="M300 70l66 120h-40z" fill="#2dd4bf"/>
-    <rect x="244" y="190" width="112" height="150" fill="#f9a8d4"/>
-    <rect x="320" y="190" width="36" height="150" fill="#f472b6"/>
-    <path d="M284 268v-30a16 16 0 0 1 32 0v30z" fill="#2e1065"/>
-
+    <path d="M300 70l66 120H234z"/>
+    <rect x="244" y="190" width="112" height="150"/>
     <!-- torres laterales -->
-    <path d="M112 160l58 104H54z" fill="#5eead4"/>
-    <path d="M112 160l58 104h-36z" fill="#2dd4bf"/>
-    <rect x="64" y="264" width="96" height="236" fill="#f9a8d4"/>
-    <rect x="128" y="264" width="32" height="236" fill="#f472b6"/>
-    <path d="M98 350v-26a14 14 0 0 1 28 0v26z" fill="#2e1065"/>
-
-    <path d="M488 160l58 104H430z" fill="#5eead4"/>
-    <path d="M488 160l58 104h-36z" fill="#2dd4bf"/>
-    <rect x="440" y="264" width="96" height="236" fill="#f9a8d4"/>
-    <rect x="504" y="264" width="32" height="236" fill="#f472b6"/>
-    <path d="M474 350v-26a14 14 0 0 1 28 0v26z" fill="#2e1065"/>
-
+    <path d="M112 160l58 104H54z"/>
+    <rect x="64" y="264" width="96" height="236"/>
+    <path d="M488 160l58 104H430z"/>
+    <rect x="440" y="264" width="96" height="236"/>
     <!-- muralla con almenas -->
-    <path d="M160 500V318h40v26h40v-26h40v26h40v-26h40v26h40v-26h40v182z" fill="#fbcfe8"/>
-    <path d="M400 318h40v182h-40z" fill="#f9a8d4"/>
-    <!-- puerta -->
-    <path d="M256 500v-74a44 44 0 0 1 88 0v74z" fill="#7c3aed"/>
-    <path d="M300 382v118" stroke="#2e1065" stroke-width="5"/>
-    <circle cx="286" cy="448" r="6" fill="#fde047"/>
-    <circle cx="314" cy="448" r="6" fill="#fde047"/>
-    <!-- ventanas de la muralla -->
-    <path d="M190 430v-22a13 13 0 0 1 26 0v22z" fill="#2e1065"/>
-    <path d="M384 430v-22a13 13 0 0 1 26 0v22z" fill="#2e1065"/>
+    <path d="M160 500V318h40v26h40v-26h40v26h40v-26h40v26h40v-26h40v182z"/>
     <!-- base -->
-    <rect x="40" y="500" width="520" height="28" rx="14" fill="#2e1065"/>
+    <rect x="40" y="500" width="520" height="28" rx="14"/>
+  </g>
+  <!-- luces encendidas -->
+  <g fill="#fde047">
+    <path d="M284 268v-30a16 16 0 0 1 32 0v30z"/>
+    <path d="M98 350v-26a14 14 0 0 1 28 0v26z"/>
+    <path d="M474 350v-26a14 14 0 0 1 28 0v26z"/>
+    <path d="M190 430v-22a13 13 0 0 1 26 0v22z"/>
+    <path d="M384 430v-22a13 13 0 0 1 26 0v22z"/>
+    <path d="M256 500v-74a44 44 0 0 1 88 0v74z" opacity=".9"/>
   </g>
 </svg>
