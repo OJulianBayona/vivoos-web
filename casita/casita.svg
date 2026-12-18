@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" role="img" aria-label="Silueta de una casita">
+  <!-- Silueta de expectativa provisional (no es el producto real): reemplazar con la silueta oficial de la Casita mini -->
+  <g fill="#1e0b4b" stroke="#1e0b4b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- chimenea -->
+    <rect x="388" y="96" width="46" height="96" rx="6"/>
+    <!-- techo redondeado -->
+    <path d="M300 70 520 250H80z"/>
+    <!-- cuerpo -->
+    <rect x="120" y="244" width="360" height="256" rx="18"/>
+    <!-- buhardilla -->
+    <path d="M300 150l52 52v48h-104v-48z"/>
+    <!-- base -->
+    <rect x="70" y="500" width="460" height="28" rx="14"/>
+  </g>
+  <!-- humo -->
+  <g fill="none" stroke="#a78bfa" stroke-width="10" stroke-linecap="round" opacity=".55">
+    <path d="M411 84c-18-18 18-30 0-50"/>
+  </g>
+  <!-- ventanas y puerta apagadas: todavía es secreto -->
+  <g fill="#2e1a6b">
+    <circle cx="300" cy="206" r="20"/>
+    <rect x="166" y="300" width="74" height="74" rx="16"/>
+    <rect x="360" y="300" width="74" height="74" rx="16"/>
+    <path d="M262 500v-74a38 38 0 0 1 76 0v74z"/>
+  </g>
+</svg>
